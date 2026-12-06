@@ -17,7 +17,7 @@ author_profile: true
   <a href="{{ '/pages/other-experience/' | relative_url }}" style="display:inline-block; background:#17365d; color:white; padding:10px 16px; border-radius:8px; text-decoration:none; font-size:15px; font-weight:600;">Other Experience</a>
 
 </div>
-## About Me
+
 
 Dr. Muralidharan Murugesan is an academician, researcher and software developer with 38 years of distinguished service in higher education. He is a retired Associate Professor of Computer Science and former Head of the Department of Computer Science at Nehru Memorial College (Autonomous), Puthanampatti, Tiruchirappalli.
 
