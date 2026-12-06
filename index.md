@@ -6,16 +6,20 @@ author_profile: true
 ---
 
 
-## Academic and Professional Portfolio
+# Prelude
 
-Welcome to my academic and professional portfolio.
+## MuralisVault – An Insight into My Timeline
 
-This website provides information about my academic
-qualifications, professional experience, research
-publications, books, invited lectures and other activities.
+### A Journey Through Knowledge, Technology and Memories
 
-My professional interests include Computer Science,
-teaching, research, emerging technologies and educational
-resource development.
+**Dr. Muralidharan Murugesan | Educator, Developer and Researcher**
+
+With 38 years of experience in higher education, I have witnessed and experienced the remarkable evolution of Computer Science, teaching methodologies and the educational landscape. A passionate advocate of Python programming, my research interests focus on Web Mining and Machine Learning. I have also been actively involved in institutional development and academic excellence.
+
+Beyond my academic and technical pursuits, I nurture a deep passion for photography and exploring the rich heritage of ancient Indian architecture.
+
+The pages that follow reflect my personal and professional timeline – a journey through changing curricula, emerging technologies and evolving educational practices. They capture how I have adapted, learned and grown while navigating the winds of change throughout my career.
+
+**Welcome to MuralisVault – a collection of milestones, memories, experiences and events that have shaped my journey.**
 
 ---
