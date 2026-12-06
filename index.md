@@ -5,7 +5,6 @@ permalink: /
 author_profile: true
 ---
 
-<h2>MuralisVault – An Insight into My Timeline</h2>
 
 <p><strong>Dr. Muralidharan Murugesan | Educator, Developer and Researcher</strong></p>
 
