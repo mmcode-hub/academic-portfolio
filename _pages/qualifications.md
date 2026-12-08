@@ -9,11 +9,12 @@ author_profile: true
 
 | Qualification | Details |
 |---|---|
-| **Ph.D.** | **Computer Science**, Bharathidasan University, 2018  <br>Dissertation: *“An adaptive framework for improving the performance of the Web/Proxy Server using Weblog Mining”* |
-| **M.Phil.** | **Computer Science**, Bharathidasan University, 2013  <br>Dissertation: *“Knowledge base creation thru WUM and CBR”* |
-| **PGDHET** | Post Graduate Diploma in Higher Education Technology, **Bharathidasan University**, 2005  |
-| **PGDCA** | Post Graduate Diploma in Computer Applications, **Bharathidasan University**, 1987  |
+| **Ph.D.** | **Computer Science**, Bharathidasan University, 2018 <br>Dissertation: *"An adaptive framework for improving the performance of the Web/Proxy Server using Weblog Mining"* |
+| **M.Phil.** | **Computer Science**, Bharathidasan University, 2013 <br>Dissertation: *"Knowledge base creation through WUM and CBR"* |
+| **PGDHET** | Post Graduate Diploma in Higher Education Technology, **Bharathidasan University**, 2005 |
+| **PGDCA** | Post Graduate Diploma in Computer Applications, **Bharathidasan University**, 1987 |
 | **M.Sc.** | Master of Science in Physics, **Annamalai University**, 1985 |
+
 ---
 
 ## Awards & Recognitions
