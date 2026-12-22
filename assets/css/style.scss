@@ -279,5 +279,199 @@ main li {
     font-size: 16px;
     text-align: left;
   }
+  /* =========================================
+   ACADEMIC PORTAL - HOMEPAGE WELCOME SECTION
+   ========================================= */
+
+.welcome-section {
+  max-width: 1200px;
+  margin: 45px auto;
+  padding: 30px;
+
+  display: grid;
+  grid-template-columns: 35% 65%;
+  gap: 35px;
+
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* LEFT PROFILE COLUMN */
+
+.profile-panel {
+  text-align: center;
+  padding: 20px;
+  border-right: 1px solid #e0e5ea;
+}
+
+.profile-image {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #e8eef4;
+  margin-bottom: 15px;
+}
+
+.profile-panel h2 {
+  color: #17365d;
+  font-size: 24px;
+}
+
+.profile-panel h3 {
+  color: #007c91;
+  font-size: 16px;
+}
+
+.profile-panel p {
+  line-height: 1.7;
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  display: inline-block;
+  padding: 7px 12px;
+  background: #17365d;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.social-links a:hover {
+  background: #007c91;
+}
+
+/* RIGHT INTRODUCTION COLUMN */
+
+.welcome-content {
+  padding: 20px;
+}
+
+.welcome-content h1 {
+  color: #17365d;
+  font-size: 30px;
+}
+
+.welcome-content h3 {
+  color: #007c91;
+  font-size: 20px;
+}
+
+.welcome-content p {
+  color: #263238;
+  line-height: 1.9;
+  text-align: justify;
+  margin-bottom: 18px;
+}
+
+
+/* =========================================
+   THREE PORTAL VISUAL CARDS
+   ========================================= */
+
+.portal-section {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.portal-section > h2 {
+  text-align: center;
+  color: #17365d;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.portal-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.portal-card {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.portal-card:hover {
+  transform: translateY(-6px);
+}
+
+.portal-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.portal-card h3 {
+  color: #17365d;
+  font-size: 21px;
+  padding: 10px 12px 0;
+}
+
+.portal-card p {
+  color: #52677d;
+  line-height: 1.7;
+  padding: 0 18px;
+  min-height: 65px;
+}
+
+.portal-card a {
+  display: inline-block;
+  background: #007c91;
+  color: #ffffff;
+  padding: 9px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.portal-card a:hover {
+  background: #17365d;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .welcome-section {
+    grid-template-columns: 1fr;
+    margin: 20px 10px;
+    padding: 15px;
+  }
+
+  .profile-panel {
+    border-right: none;
+    border-bottom: 1px solid #e0e5ea;
+  }
+
+  .portal-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-content h1 {
+    font-size: 25px;
+  }
+
+} 
 
 }
