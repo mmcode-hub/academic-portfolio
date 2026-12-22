@@ -1,5 +1,5 @@
 # ==========================================
-# MuralisVault Academic Portfolio
+# MuralisVault Academic Portal
 # Jekyll Configuration
 # ==========================================
 
@@ -7,52 +7,32 @@
 
 title: "MuralisVault"
 
-name: "Muralidharan Murugesan"
+name: "Dr. Muralidharan Murugesan"
 
-description: >-
-  Academic and professional portfolio of
-  Muralidharan Murugesan, covering qualifications,
-  teaching experience, research publications,
-  books, invited lectures and professional activities.
+description: "Academic Portal | Experiences, Research and Teaching"
 
 locale: "en-IN"
 
 repository: "mmcode-hub/academic-portfolio"
 
-# Temporary GitHub Pages address
+# GitHub Pages address (temporary)
 
 url: "https://mmcode-hub.github.io"
 
 baseurl: "/academic-portfolio"
 
-# Theme configuration
-
-remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-
-minimal_mistakes_skin: "air"
-
 # Plugins
 
 plugins:
-  - jekyll-remote-theme
-  - jekyll-include-cache
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
 
-# Website settings
-
-search: true
-
-breadcrumbs: true
-
-show_date: false
-
 # Author information
 
 author:
-  name: "Muralidharan Murugesan"
-  bio: "Academic Professional | Computer Science"
+  name: "Dr. Muralidharan Murugesan"
+  bio: "Educator | Researcher | Developer"
   location: "India"
   avatar: "/assets/images/profile.jpg"
 
@@ -77,13 +57,7 @@ author:
       icon: "fas fa-fw fa-envelope"
       url: "mailto:mmezhind@gmail.com"
 
-# Social media configuration
-
-social:
-  type: Person
-  name: "Muralidharan Murugesan"
-
-# Include pages directory
+# Include academic pages
 
 include:
   - _pages
@@ -95,8 +69,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
-      author_profile: true
+      layout: default
 
 # Time zone
 
