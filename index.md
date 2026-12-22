@@ -1,25 +1,135 @@
 ---
-title: "Prelude"
+title: "Academic Portal"
 layout: default
 permalink: /
-author_profile: true
 ---
-<h2>MuralisVault – An Insight into My Timeline</h2>
 
-<p><strong>Dr. Muralidharan Murugesan | Educator, Developer and Researcher</strong></p>
+<!-- WELCOME SECTION -->
 
-<p style="font-size: 0.85em; color: #52677d; margin-top: -8px;">
-  <em>"A Journey Through Knowledge, Technology and Memories"</em>
-</p>
+<section class="welcome-section">
 
-With 38 years of experience in higher education, I have witnessed and experienced the remarkable evolution of Computer Science, teaching methodologies and the educational landscape. A passionate advocate of Python programming, my research interests focus on Web Mining and Machine Learning. I have also been actively involved in institutional development and academic excellence. 
+  <!-- LEFT COLUMN: PROFILE -->
 
-Beyond my academic and technical pursuits, I nurture a deep passion for photography and exploring the rich heritage of ancient Indian architecture.
+  <div class="profile-panel">
 
-The pages that follow reflect my personal and professional timeline – a journey through changing curricula, emerging technologies and evolving educational practices. They capture how I have adapted, learned and grown while navigating the winds of change throughout my career.
+    <img src="{{ '/assets/images/profile.jpg' | relative_url }}"
+         alt="Dr. Muralidharan Murugesan"
+         class="profile-image">
 
-**Welcome to MuralisVault** – a collection of milestones, memories, experiences and events that have shaped my journey.
+    <h2>Dr. Muralidharan Murugesan</h2>
+
+    <h3>Educator | Researcher | Developer</h3>
+
+    <p>
+      Academic Professional with 38 years of experience
+      in Higher Education.
+    </p>
+
+    <div class="social-links">
+
+      <a href="https://www.linkedin.com/in/muralitalks/" target="_blank">LinkedIn</a>
+
+      <a href="https://facebook.com/muralioff" target="_blank">Facebook</a>
+
+      <a href="https://x.com/muralinehru" target="_blank">X</a>
+
+      <a href="https://instagram.com/muralioff" target="_blank">Instagram</a>
+
+      <a href="mailto:mmezhind@gmail.com">Email</a>
+
+    </div>
+
+  </div>
 
 
+  <!-- RIGHT COLUMN: INTRODUCTION -->
 
----
+  <div class="welcome-content">
+
+    <h1>Welcome to the Academic Portal</h1>
+
+    <h3>Learn, Unlearn and Relearn</h3>
+
+    <p>
+      My academic journey spans 38 years of teaching,
+      research, institutional development and academic
+      administration in Higher Education.
+    </p>
+
+    <p>
+      My professional interests include Computer Science,
+      Python Programming, Web Mining, Machine Learning
+      and emerging Artificial Intelligence technologies.
+    </p>
+
+    <p>
+      This portal presents my academic qualifications,
+      professional experience, research contributions,
+      publications, teaching activities and services.
+    </p>
+
+    <p>
+      It is a record of continuous learning, professional
+      engagement and contributions to higher education.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- THREE PORTAL CARDS -->
+
+<section class="portal-section">
+
+  <h2>Explore MuralisVault</h2>
+
+  <div class="portal-cards">
+
+    <div class="portal-card">
+      <img src="{{ '/assets/images/personal-card.jpg' | relative_url }}"
+           alt="Personal MuralisVault">
+
+      <h3>Personal</h3>
+
+      <p>
+        Reflections, personal experiences, memories
+        and interests.
+      </p>
+
+      <a href="https://muralisvault.in">Explore</a>
+    </div>
+
+
+    <div class="portal-card">
+      <img src="{{ '/assets/images/journeys-card.jpg' | relative_url }}"
+           alt="Journeys and Explorations">
+
+      <h3>Journeys & Explorations</h3>
+
+      <p>
+        Temples, heritage sites, historical places
+        and travel experiences.
+      </p>
+
+      <a href="https://journeys.muralisvault.in">Explore</a>
+    </div>
+
+
+    <div class="portal-card">
+      <img src="{{ '/assets/images/knowledge-card.jpg' | relative_url }}"
+           alt="Knowledge Repository">
+
+      <h3>Knowledge Repository</h3>
+
+      <p>
+        Programming, Python, Computer Science,
+        Artificial Intelligence and learning resources.
+      </p>
+
+      <a href="https://knowledge.muralisvault.in">Explore</a>
+    </div>
+
+  </div>
+
+</section>
