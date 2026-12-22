@@ -1,6 +1,6 @@
 ---
 title: "Prelude"
-layout: single
+layout: default
 permalink: /
 author_profile: true
 ---
