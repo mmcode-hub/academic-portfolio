@@ -1,0 +1,283 @@
+---
+---
+
+@charset "utf-8";
+
+/* =================================
+   MURALISVAULT ACADEMIC PORTAL
+   COMMON DESIGN
+   ================================= */
+
+:root {
+  --primary: #17365d;
+  --secondary: #007c91;
+  --background: #f4f7fa;
+  --text: #263238;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary);
+}
+
+/* =================================
+   HEADER
+   ================================= */
+
+.site-header {
+  background: var(--primary);
+  color: white;
+  padding: 18px 5%;
+  border-bottom: 4px solid var(--secondary);
+}
+
+.header-container {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* LOGO AND BRAND */
+
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.site-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-text a {
+  color: white !important;
+  text-decoration: none;
+}
+
+.brand-text h1 {
+  color: white !important;
+  margin: 0;
+  font-size: 30px;
+}
+
+.brand-text p {
+  color: white !important;
+  margin: 5px 0 0;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+}
+
+/* =================================
+   NAVIGATION
+   ================================= */
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.main-navigation a {
+  color: white !important;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 9px 12px;
+  border-radius: 5px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.main-navigation a:hover {
+  background: var(--secondary);
+  color: white !important;
+}
+
+/* =================================
+   MAIN CONTENT
+   ================================= */
+
+main {
+  max-width: 1200px;
+  min-height: 450px;
+  margin: 40px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+main h1 {
+  color: var(--primary);
+  font-size: 32px;
+  margin-top: 0;
+}
+
+main h2 {
+  color: var(--primary);
+  font-size: 25px;
+  margin-top: 1.8em;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #dce3eb;
+}
+
+main h3 {
+  color: #245580;
+  font-size: 20px;
+  margin-top: 1.4em;
+}
+
+main p {
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.85;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+main li {
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+/* =================================
+   ACADEMIC PROFILE IMAGE
+   ================================= */
+
+.academic-profile {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.academic-profile img {
+  width: 220px;
+  height: 250px;
+  object-fit: cover;
+  border: 2px solid #cccccc;
+  padding: 3px;
+}
+
+/* =================================
+   ACADEMIC SECTION NAVIGATION
+   ================================= */
+
+.section-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 30px;
+}
+
+.section-navigation a {
+  display: inline-block;
+  background: var(--primary);
+  color: white !important;
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.section-navigation a:hover {
+  background: var(--secondary);
+}
+
+/* =================================
+   FOOTER
+   ================================= */
+
+.site-footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 28px;
+  margin-top: 50px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.site-footer p {
+  margin: 5px 0;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+   ================================= */
+
+@media (max-width: 768px) {
+
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .site-brand {
+    justify-content: center;
+  }
+
+  .brand-text h1 {
+    font-size: 25px;
+  }
+
+  .main-navigation {
+    justify-content: center;
+    margin-left: 0;
+    gap: 5px;
+  }
+
+  .main-navigation a {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  main {
+    margin: 20px 15px;
+    padding: 20px;
+  }
+
+  main h1 {
+    font-size: 27px;
+  }
+
+  main h2 {
+    font-size: 22px;
+  }
+
+  main p {
+    font-size: 16px;
+    text-align: left;
+  }
+
+}
