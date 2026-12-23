@@ -20,19 +20,28 @@ permalink: /
 
     <h3>Educator | Researcher | Developer</h3>
 
-   <div class="social-links">
+<div class="social-links">
 
-      <a href="https://www.linkedin.com/in/muralitalks/" target="_blank">LinkedIn</a>
+  <a href="https://linkedin.com/in/muralitalks"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="LinkedIn">in</a>
 
-      <a href="https://facebook.com/muralioff" target="_blank">Facebook</a>
+  <a href="https://facebook.com/muralioff"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Facebook">f</a>
 
-      <a href="https://x.com/muralinehru" target="_blank">X</a>
+  <a href="https://x.com/muralinehru"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="X">𝕏</a>
 
-      <a href="https://instagram.com/muralioff" target="_blank">Instagram</a>
+  <a href="https://instagram.com/muralioff"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Instagram">◎</a>
 
-      <a href="mailto:mmezhind@gmail.com">Email</a>
+  <a href="mailto:mmezhind@gmail.com"
+     aria-label="Email">✉</a>
 
-    </div>
+</div>
 
   </div>
 
