@@ -20,12 +20,7 @@ permalink: /
 
     <h3>Educator | Researcher | Developer</h3>
 
-    <p>
-      Academic Professional with 38 years of experience
-      in Higher Education.
-    </p>
-
-    <div class="social-links">
+   <div class="social-links">
 
       <a href="https://www.linkedin.com/in/muralitalks/" target="_blank">LinkedIn</a>
 
