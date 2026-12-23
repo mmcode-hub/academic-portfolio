@@ -289,8 +289,8 @@ main li {
   padding: 30px;
 
   display: grid;
-  grid-template-columns: 35% 65%;
-  gap: 35px;
+  grid-template-columns: minmax(280px, 35%) minmax(0, 1fr);
+  gap: 30px;
 
   background: #ffffff;
   border-radius: 12px;
@@ -395,7 +395,7 @@ main li {
 
 .portal-cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
 }
 
@@ -471,7 +471,6 @@ main li {
   .welcome-content h1 {
     font-size: 25px;
   }
-
-} 
-
 }
+
+} }
