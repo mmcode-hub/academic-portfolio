@@ -231,7 +231,6 @@ main li {
 .site-footer p {
   margin: 5px 0;
 }
-
 /* =================================
    MOBILE RESPONSIVENESS
    ================================= */
@@ -279,7 +278,11 @@ main li {
     font-size: 16px;
     text-align: left;
   }
-  /* =========================================
+
+}
+
+
+/* =========================================
    ACADEMIC PORTAL - HOMEPAGE WELCOME SECTION
    ========================================= */
 
@@ -448,7 +451,7 @@ main li {
 
 
 /* =========================================
-   RESPONSIVE DESIGN
+   HOMEPAGE - MOBILE RESPONSIVENESS
    ========================================= */
 
 @media (max-width: 768px) {
@@ -471,3 +474,6 @@ main li {
   .welcome-content h1 {
     font-size: 25px;
   }
+
+}
+
