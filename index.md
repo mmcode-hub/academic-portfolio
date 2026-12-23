@@ -91,10 +91,10 @@ permalink: /
   <div class="portal-cards">
 
     <div class="portal-card">
-      <img src="{{ '/assets/images/personal-card.jpg' | relative_url }}"
-           alt="Personal MuralisVault">
+      <img src="{{ '/assets/images/personnel-card.jpg' | relative_url }}"
+           alt="Personnel MuralisVault">
 
-      <h3>Personal</h3>
+      <h3>Personnel</h3>
 
       <p>
         Reflections, personal experiences, memories
