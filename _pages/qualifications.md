@@ -8,7 +8,7 @@ author_profile: true
 
 ### Academic Foundation
 
-My academic journey began with a strong foundation in the sciences. I completed my B.Sc. in Physics from the University of Madras in 1983, followed by an M.Sc. in Physics from Annamalai University in 1985.
+My academic journey began with a strong foundation in the sciences. I completed my **B.Sc. in Physics** from the **University of Madras** in **1983**, followed by an **M.Sc. in Physics** from **Annamalai University** in **1985**.
 
 With the growing importance of computing and information technology, I expanded my academic interests into Computer Science. I completed a Post Graduate Diploma in Computer Applications (PGDCA) from Bharathidasan University in 1987. This qualification marked an important transition in my academic journey and laid the foundation for my career in Computer Science.
 
