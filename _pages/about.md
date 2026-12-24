@@ -11,7 +11,7 @@ layout: single
     <img src="{{ '/assets/images/annamalai-card.jpg' | relative_url }}"
          alt="Annamalai University">
 
-    <img src="{{ '/assets/images/bdu-card.jpg' | relative_url }}"
+    <img src="{{ '/assets/images/bdu-card.jpeg' | relative_url }}"
          alt="Bharathidasan University">
 
   </div>
