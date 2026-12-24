@@ -476,4 +476,78 @@ main li {
   }
 
 }
+/* =========================================
+   ACADEMIC PORTAL - ABOUT ME PAGE
+   ========================================= */
+
+.about-section {
+  display: grid;
+  grid-template-columns: 32% 68%;
+  gap: 45px;
+  align-items: start;
+  padding: 20px 5px;
+}
+
+/* LEFT COLUMN - TWO IMAGES */
+
+.about-images {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  align-items: center;
+}
+
+.about-images img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* RIGHT COLUMN - BIOGRAPHY */
+
+.about-content {
+  padding: 0 15px;
+}
+
+.about-content h1 {
+  color: #17365d;
+  font-size: 30px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  color: #263238;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: justify;
+  margin-bottom: 22px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-images img {
+    max-width: 300px;
+  }
+
+  .about-content {
+    padding: 0 5px;
+  }
+
+  .about-content h1 {
+    font-size: 26px;
+  }
+
+}
+
 
