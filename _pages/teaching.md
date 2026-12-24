@@ -21,6 +21,11 @@ My approach to teaching combines strong fundamentals, practical programming expe
 
 During my academic career, I have handled various undergraduate and postgraduate courses, including:
 
+| Subject Name | Subject Name | Subject Name |
+| :------------: | :------------: | :------------: |
+| Operating Systems | Algorithms and Data Structure | Computer Graphics |
+|  Data Base  |  Artificial Intelligence  |  Web Tecnologies |
+
 - Operating Systems
 - Algorithms and Data Structures
 - Computer Graphics
