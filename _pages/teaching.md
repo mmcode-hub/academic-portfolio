@@ -5,8 +5,6 @@ layout: single
 author_profile: true
 ---
 
-
-
 # Teaching Philosophy and Experience
 
 ## My Teaching Philosophy
@@ -17,75 +15,40 @@ Computer Science is a rapidly evolving discipline. To remain relevant and effect
 
 My approach to teaching combines strong fundamentals, practical programming experience and exposure to emerging technologies. I believe that students should not merely learn to use technology but should also understand the concepts and principles behind it.
 
-## 1. Subjects Handled
+## Subjects Handled
 
 During my academic career, I have handled various undergraduate and postgraduate courses, including:
 
-| Subject Name | Subject Name | Subject Name |
-| :------------: | :------------: | :------------: |
-| Operating Systems | Algorithms and Data Structure | Computer Graphics |
-|  Data Base  |  Artificial Intelligence  |  Web Tecnologies |
+**Core Computer Science:** Operating Systems, Algorithms and Data Structures, Computer Graphics, Database Management Systems, Artificial Intelligence, Web Technologies and Software Engineering.
 
-- Operating Systems
-- Algorithms and Data Structures
-- Computer Graphics
-- Database Management Systems
-- Artificial Intelligence
-- Web Technologies
-- Software Engineering
+## Operating Systems and Computing Platforms
 
-## 2. Operating Systems and Computing Platforms
+My teaching and practical experience have covered different generations of operating systems:
 
-My teaching and practical experience have covered different generations of operating systems and computing platforms.
+**Operating Systems:** CP/M, MS-DOS, SCO UNIX, Novell NetWare, Microsoft Windows and Linux.
 
-**Operating Systems:**
-- CP/M
-- MS-DOS
-- SCO UNIX
-- Novell NetWare
-- Microsoft Windows
-- Linux
-
-## 3. Programming Languages
+## Programming Languages
 
 I have worked with and taught programming languages across different generations of computing:
 
-- BASIC
-- COBOL
-- FORTRAN
-- PASCAL
-- C
-- C++
-- Java
-- Python
-- Perl
-- R
+**Programming Languages:** BASIC, COBOL, FORTRAN, PASCAL, C, C++, Java, Python, Perl and R.
 
-## 4. Advanced Areas of Study
+## Advanced Areas of Study
 
-With the advancement of computing technologies, my academic interests and teaching activities have extended to several emerging areas:
+With the advancement of computing technologies, my academic interests and teaching activities have extended to emerging areas:
 
-- Machine Learning
-- Web Mining
-- Data Analytics
+**Advanced Areas:** Machine Learning, Web Mining and Data Analytics.
 
-## 5. Tools and Development Environments
+## Tools and Development Environments
 
-My practical experience includes the use of programming tools, analytical platforms and software development environments:
+My practical experience includes programming tools, analytical platforms and software development environments:
 
-- Pandas
-- Anaconda
-- Spyder
-- GitHub
+**Tools and Platforms:** Pandas, Anaconda, Spyder and GitHub.
 
-## 6. Computing Platforms – A Journey Through Generations
+## Computing Platforms – A Journey Through Generations
 
 My teaching career has provided an opportunity to witness and work with several generations of computing hardware, from early microcomputers to modern processor-based personal computers.
 
-Some of the computing platforms I have experienced include:
-
-- TDC 316
-- Apple IIe
-- IBM PC and Intel processor-based systems
+**Computing Systems:** TDC 316, Apple IIe, IBM PC and Intel processor-based systems.
 
 This journey through different generations of computing has given me a valuable perspective on the evolution of computer hardware, operating systems, programming languages and software development practices.
