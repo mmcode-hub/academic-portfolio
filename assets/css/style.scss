@@ -595,3 +595,25 @@ main li {
   margin: 0;
 }
 
+/* CV DOWNLOAD BUTTON */
+
+.cv-download {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.cv-download a {
+  display: inline-block;
+  background: #007c91;
+  color: #ffffff;
+  padding: 11px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.cv-download a:hover {
+  background: #17365d;
+}
