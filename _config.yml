@@ -17,9 +17,8 @@ repository: "mmcode-hub/academic-portfolio"
 
 # GitHub Pages address (temporary)
 
-url: "https://mmcode-hub.github.io"
-
-baseurl: "/academic-portfolio"
+url: "https://academic.muralisvault.in"
+baseurl: ""
 
 # Plugins
 
