@@ -8,7 +8,7 @@ layout: single
 
   <div class="recognition-panel">
 
-  <h2>Awards & Recognition</h2>
+  <h2>🏅 Awards & Recognition</h2>
 
   <p>
     My academic career and institutional contributions have been
