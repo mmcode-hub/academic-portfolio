@@ -51,7 +51,7 @@ layout: single
 
   <div class="about-content">
 
-   <h1>My Academic Journey</h1>
+   <h1>My Reflections</h1>
 
     <p>
       I am <strong>Dr. Muralidharan Murugesan</strong>—a retired
