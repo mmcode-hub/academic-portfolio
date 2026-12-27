@@ -42,7 +42,12 @@ permalink: /
      aria-label="Email">✉</a>
 
 </div>
-
+<div class="cv-download">
+  <a href="{{ '/assets/documents/muralidharan-murugesan-cv.pdf' | relative_url }}"
+     download>
+    ↓ Download My CV
+  </a>
+</div>
   </div>
 
 
