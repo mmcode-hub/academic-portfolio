@@ -43,7 +43,7 @@ permalink: /
 
 </div>
 <div class="cv-download">
-  <a href="{{ '/assets/documents/muralidharan-murugesan-cv.pdf' | relative_url }}"
+  <a href="{{ '/assets/images/muralidharan-murugesan-cv.pdf' | relative_url }}"
      download>
     ↓ Download My CV
   </a>
