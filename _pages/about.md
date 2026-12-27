@@ -6,15 +6,48 @@ layout: single
 
 <div class="about-section">
 
-  <div class="about-images">
+  <div class="recognition-panel">
 
-    <img src="{{ '/assets/images/annamalai-card.jpg' | relative_url }}"
-         alt="Annamalai University">
+  <h2>Awards & Recognition</h2>
 
-    <img src="{{ '/assets/images/bdu-card.jpeg' | relative_url }}"
-         alt="Bharathidasan University">
+  <p>
+    My academic career and institutional contributions have been
+    recognised through awards and appreciations from universities,
+    government bodies and my institution.
+  </p>
 
+  <div class="recognition-item">
+    <h3>Tamil Nadu State Award (1995–96)</h3>
+    <p>
+      Best NSS Programme Officer.
+    </p>
   </div>
+
+  <div class="recognition-item">
+    <h3>Recognition from Bharathidasan University (1995)</h3>
+    <p>
+      For service rendered in cleaning Teppakulam Tank through
+      National Service Scheme (NSS).
+    </p>
+  </div>
+
+  <div class="recognition-item">
+    <h3>Institutional Appreciation (2013)</h3>
+    <p>
+      For serving as a member of the NAAC Steering Committee
+      during the NAAC Peer Team visit.
+    </p>
+  </div>
+
+  <div class="recognition-item">
+    <h3>Institutional Appreciation (2013)</h3>
+    <p>
+      For serving as Coordinator for the UGC Autonomous
+      Review Committee.
+    </p>
+  </div>
+
+</div>
 
   <div class="about-content">
 
