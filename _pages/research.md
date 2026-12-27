@@ -1,6 +1,7 @@
 ---
-title: "Research & Publications"
-permalink: /pages/publications/
+title: "Research"
+permalink: /pages/research/
+layout: single
 author_profile: true
 ---
 
