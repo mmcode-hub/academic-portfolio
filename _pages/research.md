@@ -17,14 +17,7 @@ Throughout this journey, I have been fortunate to receive valuable guidance and 
 
 ## Research Areas
 
-My research interests have evolved along with developments in computing and intelligent systems. My principal areas of interest include:
-
-- Artificial Intelligence
-- Case-Based Reasoning
-- Web Usage Mining
-- Web Log Mining
-- Machine Learning
-- Web Server Performance Optimisation
+My research interests have evolved along with developments in computing and intelligent systems. My principal areas of interest include **Artificial Intelligence, Case-Based Reasoning, Web Usage Mining, Web Log Mining, Machine Learning and Web Server Performance Optimisation**.
 
 ## Research Publications
 
